@@ -1,0 +1,1 @@
+This project uses Python to demonstrate basic programming concepts such as conditionals, loops, conversions, password validation, and QR code generation. The program includes multiple small applications and beginner Python exercises.  Language used: Python Libraries used: qrcode, Pillow (PIL)
